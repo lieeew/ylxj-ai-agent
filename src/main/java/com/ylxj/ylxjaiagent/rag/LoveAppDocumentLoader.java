@@ -1,11 +1,12 @@
 package com.ylxj.ylxjaiagent.rag;
 
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.ai.reader.markdown.MarkdownDocumentReader;
+import org.springframework.ai.reader.markdown.config.MarkdownDocumentReaderConfig;
 import org.springframework.core.io.Resource;
 import org.springframework.core.io.support.ResourcePatternResolver;
 import org.springframework.stereotype.Component;
-
-import javax.swing.text.Document;
+import org.springframework.ai.document.Document;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
@@ -41,6 +42,4 @@ class LoveAppDocumentLoader {
         }
         return allDocuments;
     }
-}
-
 }
